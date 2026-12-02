@@ -1,2 +1,7 @@
 # Preserve the exact bytes covered by the S62.46 verification manifest.
-S62.46/** -text
+*.py -text
+*.txt -text
+*.md -text
+data/** -text
+models/** -text
+results/** -text
