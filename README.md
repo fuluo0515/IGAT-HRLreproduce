@@ -27,12 +27,12 @@ M37 使用均匀回放，S53 使用首步分层回放，两者的奖励配置也
 
 ```bash
 python -m pip install -r requirements.txt
-python run.py M37 hrl --mode verify --replay-dir runs/m37_replay
-python run.py S53 hrl --mode predict --kind S --output runs/s53_predictions.jsonl
-python run.py S53 hrl --mode evaluate --kind S --predictions runs/s53_predictions.jsonl
-python run.py S53 hrl --mode train --run-dir runs/s53_dqn --compare-reference
-python run.py M37 igat --output runs/igat_full61.pt --compare-reference
-python run.py M37 cache --output-dir runs/rebuilt_cache --verify-against assets/data
+python code/run.py M37 hrl --mode verify --replay-dir runs/m37_replay
+python code/run.py S53 hrl --mode predict --kind S --output runs/s53_predictions.jsonl
+python code/run.py S53 hrl --mode evaluate --kind S --predictions runs/s53_predictions.jsonl
+python code/run.py S53 hrl --mode train --run-dir runs/s53_dqn --compare-reference
+python code/run.py M37 igat --output runs/igat_full61.pt --compare-reference
+python code/run.py M37 cache --output-dir runs/rebuilt_cache --verify-against assets/data
 ```
 
 `--kind S` 表示单根因，`--kind M` 表示多根因。DQN 重训输出为训练目录下的 `final.pt`，预测时可以用 `--policy` 指定。
