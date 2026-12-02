@@ -1,6 +1,6 @@
-# IGAT-HRL TrainTicket 复现
+# IGAT-HRL 复现
 
-本目录整理了两个本地配方。M37 使用均匀回放，S53 使用首步分层回放，两者的奖励配置也不同。两版共用同一份 IGAT 和二值检测输入。每个配方都能评估单根因和多根因。
+M37 使用均匀回放，S53 使用首步分层回放，两者的奖励配置也不同。两版共用同一份 IGAT 和二值检测输入。每个配方都能评估单根因和多根因。
 
 |对应版本 | 单根因 Top1 | 多根因 RE@3 |
 |---|---|---|
@@ -23,26 +23,7 @@
 | `release_support.py`、`reference_assets.json` | 共享路径、文件哈希、冻结预测和分数核验 |
 | `requirements.txt` | Python 依赖版本 |
 
-## 运行
 
-安装 `requirements.txt` 中的依赖，把本地复跑所需文件放在以下位置：
-
-```text
-assets/
-├── data/
-│   ├── metrics_unlabel.csv
-│   ├── event_label_mapping.csv
-│   ├── cold_start.npz
-│   ├── train.npz
-│   ├── test_single.npz
-│   └── test_multi.npz
-└── models/
-    ├── igat_full61.pt
-    ├── hrl_M37.pt
-    └── hrl_S53.pt
-```
-
-`IGAT_HRL_ASSETS` 可指定其他资产目录，`IGAT_HRL_METRICS_CSV` 可单独指定原指标 CSV。下面的输出路径要使用新位置：
 
 ```bash
 python -m pip install -r requirements.txt
