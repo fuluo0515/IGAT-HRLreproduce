@@ -1,0 +1,21 @@
+{
+  "events": 42,
+  "samples": 440,
+  "level": "service",
+  "deduplication": "first occurrence of each service in ranked_pairs",
+  "ranking_source": "full ranked_pairs, including supplementary pairs",
+  "primary_aggregation": "mean sample hit rate within each event, then equal mean across events",
+  "event_macro": {
+    "Top1": 0.6246031746031745,
+    "Top3": 0.7706349206349207,
+    "Top5": 0.8071428571428572
+  },
+  "sample_micro": {
+    "Top1": 0.6204545454545455,
+    "Top3": 0.7795454545454545,
+    "Top5": 0.8159090909090909
+  },
+  "empty_rankings": 0,
+  "missing_rows": 0,
+  "duplicate_rows": 0
+}

@@ -1,0 +1,2 @@
+# Preserve the exact bytes covered by the S62.46 verification manifest.
+S62.46/** -text

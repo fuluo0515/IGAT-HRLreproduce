@@ -7,3 +7,8 @@ __pycache__/
 *.pth
 *.npz
 *.jsonl
+
+/S62.46/data/metrics_unlabel.csv
+!/S62.46/models/*.pt
+!/S62.46/data/*.npz
+!/S62.46/results/*.jsonl

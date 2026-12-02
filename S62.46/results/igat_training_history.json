@@ -1,0 +1,198 @@
+[
+  {
+    "epoch": 1,
+    "bce": 0.19584132214107655
+  },
+  {
+    "epoch": 2,
+    "bce": 0.12477140765119073
+  },
+  {
+    "epoch": 3,
+    "bce": 0.11819127236573113
+  },
+  {
+    "epoch": 4,
+    "bce": 0.11328041412873774
+  },
+  {
+    "epoch": 5,
+    "bce": 0.10990213232719345
+  },
+  {
+    "epoch": 6,
+    "bce": 0.10596470137601656
+  },
+  {
+    "epoch": 7,
+    "bce": 0.10248262295807829
+  },
+  {
+    "epoch": 8,
+    "bce": 0.1006233019149856
+  },
+  {
+    "epoch": 9,
+    "bce": 0.09870461686606834
+  },
+  {
+    "epoch": 10,
+    "bce": 0.09829654700017923
+  },
+  {
+    "epoch": 11,
+    "bce": 0.09763579441863575
+  },
+  {
+    "epoch": 12,
+    "bce": 0.09774099554348466
+  },
+  {
+    "epoch": 13,
+    "bce": 0.09600752801788563
+  },
+  {
+    "epoch": 14,
+    "bce": 0.09418787095473696
+  },
+  {
+    "epoch": 15,
+    "bce": 0.09547881307142066
+  },
+  {
+    "epoch": 16,
+    "bce": 0.09258269268205228
+  },
+  {
+    "epoch": 17,
+    "bce": 0.09276792609336361
+  },
+  {
+    "epoch": 18,
+    "bce": 0.09237953850271687
+  },
+  {
+    "epoch": 19,
+    "bce": 0.09088679469677786
+  },
+  {
+    "stage": "lbfgs",
+    "step": 10,
+    "bce": 0.0820789784193039,
+    "closure_evaluations": 61
+  },
+  {
+    "stage": "lbfgs",
+    "step": 20,
+    "bce": 0.07917288690805435,
+    "closure_evaluations": 121
+  },
+  {
+    "stage": "lbfgs",
+    "step": 30,
+    "bce": 0.07705098390579224,
+    "closure_evaluations": 181
+  },
+  {
+    "stage": "lbfgs",
+    "step": 40,
+    "bce": 0.0756605714559555,
+    "closure_evaluations": 241
+  },
+  {
+    "stage": "lbfgs",
+    "step": 50,
+    "bce": 0.07451848685741425,
+    "closure_evaluations": 301
+  },
+  {
+    "stage": "lbfgs",
+    "step": 60,
+    "bce": 0.07353416085243225,
+    "closure_evaluations": 361
+  },
+  {
+    "stage": "lbfgs",
+    "step": 70,
+    "bce": 0.07272366434335709,
+    "closure_evaluations": 421
+  },
+  {
+    "stage": "lbfgs",
+    "step": 80,
+    "bce": 0.07204043865203857,
+    "closure_evaluations": 481
+  },
+  {
+    "stage": "lbfgs",
+    "step": 90,
+    "bce": 0.07139258831739426,
+    "closure_evaluations": 541
+  },
+  {
+    "stage": "lbfgs",
+    "step": 100,
+    "bce": 0.07083258032798767,
+    "closure_evaluations": 601
+  },
+  {
+    "stage": "lbfgs",
+    "step": 110,
+    "bce": 0.07033896446228027,
+    "closure_evaluations": 661
+  },
+  {
+    "stage": "lbfgs",
+    "step": 120,
+    "bce": 0.06992736458778381,
+    "closure_evaluations": 721
+  },
+  {
+    "stage": "lbfgs",
+    "step": 130,
+    "bce": 0.06954709440469742,
+    "closure_evaluations": 781
+  },
+  {
+    "stage": "lbfgs",
+    "step": 140,
+    "bce": 0.06923360377550125,
+    "closure_evaluations": 842
+  },
+  {
+    "stage": "lbfgs",
+    "step": 150,
+    "bce": 0.06895169615745544,
+    "closure_evaluations": 903
+  },
+  {
+    "stage": "lbfgs",
+    "step": 160,
+    "bce": 0.06864969432353973,
+    "closure_evaluations": 963
+  },
+  {
+    "stage": "lbfgs",
+    "step": 170,
+    "bce": 0.06833839416503906,
+    "closure_evaluations": 1024
+  },
+  {
+    "stage": "lbfgs",
+    "step": 180,
+    "bce": 0.06805288791656494,
+    "closure_evaluations": 1084
+  },
+  {
+    "stage": "lbfgs",
+    "step": 190,
+    "bce": 0.06783249229192734,
+    "closure_evaluations": 1145
+  },
+  {
+    "stage": "lbfgs",
+    "step": 200,
+    "bce": 0.06761131435632706,
+    "closure_evaluations": 1208
+  }
+]
