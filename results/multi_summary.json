@@ -1,0 +1,68 @@
+{
+  "events": 129,
+  "samples": 1290,
+  "level": "distinct root services",
+  "top_k": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "deduplication": "first occurrence of each service in full ranked_pairs, including supplementary pairs",
+  "primary_metric": "AllRootsHit: all distinct true root services must occur in the top-k",
+  "partial_metric": "RootRecall: found distinct root services / total distinct root services",
+  "any_metric": "AnyRootHit: at least one true root service occurs in the top-k",
+  "primary_aggregation": "mean per-sample scores inside each event, then equal mean across events; no single event ranking is constructed",
+  "event_macro": {
+    "AllRootsHit": {
+      "Top1": 0.011627906976744186,
+      "Top3": 0.374418604651163,
+      "Top5": 0.5364341085271317,
+      "Top10": 0.7806201550387598
+    },
+    "RootRecall": {
+      "Top1": 0.42105943152454806,
+      "Top3": 0.654651162790698,
+      "Top5": 0.7467700258397931,
+      "Top10": 0.8806201550387607
+    },
+    "AnyRootHit": {
+      "Top1": 0.8542635658914736,
+      "Top3": 0.929457364341086,
+      "Top5": 0.9496124031007759,
+      "Top10": 0.9759689922480624
+    }
+  },
+  "sample_micro": {
+    "AllRootsHit": {
+      "Top1": 0.011627906976744186,
+      "Top3": 0.3744186046511628,
+      "Top5": 0.5364341085271318,
+      "Top10": 0.7806201550387597
+    },
+    "RootRecall": {
+      "Top1": 0.42105943152454894,
+      "Top3": 0.6546511627906975,
+      "Top5": 0.7467700258397929,
+      "Top10": 0.8806201550387603
+    },
+    "AnyRootHit": {
+      "Top1": 0.8542635658914729,
+      "Top3": 0.9294573643410853,
+      "Top5": 0.9496124031007752,
+      "Top10": 0.975968992248062
+    }
+  },
+  "root_service_count_distribution": {
+    "2": 117,
+    "3": 10,
+    "1": 2
+  },
+  "root_pair_count_distribution": {
+    "2": 118,
+    "3": 11
+  },
+  "empty_rankings": 0,
+  "missing_rows": 0,
+  "duplicate_rows": 0
+}

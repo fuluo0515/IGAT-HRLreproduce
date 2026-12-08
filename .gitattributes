@@ -1,0 +1,10 @@
+# Preserve the exact bytes covered by the S57.30 verification manifest.
+*.py -text
+*.txt -text
+*.md -text
+data/** -text
+models/** -text
+results/** -text
+
+.gitattributes -text
+.gitignore -text

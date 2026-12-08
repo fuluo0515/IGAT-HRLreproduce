@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "bundle_name": "S57.30 causal detector history",
+  "bundle_sha256": {
+    ".gitattributes": "50a999cc5dc1dd3d66cb3928e08479a9ac9a862b8eef098d0b51198a4885eba0",
+    ".gitignore": "0c452b1e385eb3fa29cb0650840118625b5fe971996c2a0efb5165180492b52e",
+    "data/causal_detector.npz": "236f49adc73d1a9be5fa5510acfee4ddb210eca17ce6a47f2f7aef0fdb75fe48",
+    "data/cold_start.npz": "53ffd5e82a797ac930ec7370d0d94400552530d293eab5ffe8f8dca5d0de2b17",
+    "data/event_label_mapping.csv": "94f393a5cb7a445170f26003127eddef081c1f9d6cf70d044a7a64996dc02fcb",
+    "data/historical_threshold.npz": "46ae3210017e974df6f39e960384bf25071f08d6c54235578bea9098fd9ca1fb",
+    "data/normal_deviation_floor.npz": "550b6a562e31cdf439b65d7d90e4675805014f9a1cceacd986a173d7a29d135d",
+    "data/test_multi.npz": "75db6b2e47cd8166a97c2eb704daefece847b51136391c93f8408e35812af339",
+    "data/test_single.npz": "d66994aafbccc60d6e30877e63487a1c8521669cd499c977aedbe54fd6995e15",
+    "data/train.npz": "53f3d058bc1dab91a10e0181c81018c8dc0859faa51ba89adaa790ae8df320a2",
+    "data_utils.py": "4735e5cd727906e560756085f64ab24f5afd574a7aa0c8cdc3c660fa5bcc2404",
+    "HRL.py": "1b5dbb621de2012ed0cc0e85d3aac48428a60b39efb9d2c7ed1a4e9d09978550",
+    "IGAT-Train.py": "1c6be75bbdb371e5565ec315ef20bde1b47a1a8f0034dd0c1ecaeb8679e732af",
+    "models/hrl_alpha0p2.pt": "c336b5f2c160779a5312dc35655b4065492a4d368c2bde3f5d46d0b5d431ce72",
+    "models/igat_full61.pt": "9240f9a60d3a479fe68804137f23433f7edfa9794485eeb3415ed04186f38b1a",
+    "more_signal.py": "215f930c9dca1e97b7629ea2dfa88dc7b952b104e14ede2d5458f5222a37be4b",
+    "para.py": "ad06749cb2df0b3a9e76bf908c2987468aaa2fb78cfc884226d3f8ec34cc9687",
+    "README.md": "385b45986e56fbb304c04ee11974104a7e0607bd2856774f3482a309a06ed67e",
+    "requirements.txt": "f6b7320651114abbb0b1450703fc0d12416d6db86e312e09f309666323d3a6c5",
+    "results/igat_training_history.json": "f081365f2a41fd6e3795bcf9b18d5b46b9ec593ef71bd80be48d259b913e23d8",
+    "results/M_predictions.jsonl": "8dea4d1b481df435e0ff56a76cc1575439711703a78763efa7466b86608aede9",
+    "results/multi_summary.json": "05b7dea0a8e32c64ada15aeb9b94c5e6a6804cef28a88833bd778d81491491d6",
+    "results/parameters.json": "7cd0d5e5bd17ea65a3cf5a2f150ff5154a53d102a818bf16faaae818002c6c2e",
+    "results/S_predictions.jsonl": "bde4095c9fb11d5ef4c1c522a0975756548f8c795fb38317a06e2fc684dd6a75",
+    "results/single_summary.json": "e2c2646d6bfc8963b62cf270870edb4237122cd62627d88b4d074919fbdeb883",
+    "results/training_history.json": "8ba86c5103ea273197d3afd72f62b1a2b732c25e264e381a95841bd40377bb14",
+    "RL_brain_dqn.py": "380c59653e319828c1a45c6264b9a6b3fe5f03113921d3df7b328e9b9b2a2f49"
+  },
+  "metrics_csv_sha256": "981be4669fc8268ed5d5b5c77c7d32f7e89d70ce85ef2e2b9d4e6e2453c51f97",
+  "source": "experiments/20261206_S62_causal_threshold",
+  "protected_source_files": 45,
+  "source_models_and_npz_byte_identical": true,
+  "training_effective_configuration_identical": true,
+  "changes": "Only relative CSV/event paths and new README/verification manifest; network, reward, detector and ranking source unchanged.",
+  "strict_history_protocol": {
+    "base": "D:\\IGAT-HRL\\S62.46%",
+    "scope": "Chronological availability of detector history only. Model fitting remains offline under the original split; original processed-CSV imputation and normal-state identities are retained.",
+    "fixed": "64x52, graph, B, IGAT architecture, rewards, ranking, 61 training single-root events, S42/M129 formal tests, seed42, Adam19+LBFGS200, DQN25 passes unchanged.",
+    "baseline": "Original strictly preceding 30 labelled-normal rows. Original cold seed used only after its full window has elapsed.",
+    "q90": "Same predeclared 1452 normal calibration row identities as control, but their observed residual values enter the exact q90 only after that row timestamp. Normal label availability is a benchmark assumption.",
+    "confirmation": "No real human confirmation timestamps supplied. Simulated training labels become available at the event end; evidence uses only completed event observations. Formal S/M fault labels never enter calibration.",
+    "eq8": "At each prediction timestamp use accepted observed training fault readings from already ended events; compute min absolute deviation from current available-history mean B. Update mean only with past normal-calibration B and ended training-event B.",
+    "evidence": "Original A/B proxy grade; >=10 observed preceding controls in same block, excluding last120s; >=3 consecutive observed fault readings outside control range in original allowed direction.",
+    "borrowing": "Same exported metric and original component type; receiver/donor >=30 already available real normal residuals, positive q90 scale within factor2. Median of currently available direct donor thresholds. Never borrow final offline threshold numbers.",
+    "startup": "No past q90 evidence -> floor0 (local MAD remains). No direct/borrow evidence -> max(local MAD,q90).",
+    "interpretation": "Not an end-to-end online-learning claim. Threshold-history causality is audited, while processed input provenance and original offline train/test split are held fixed. No formal-test tuning."
+  },
+  "detector_audit": {
+    "rows": 2334,
+    "all_evidence_rows_strictly_before_prediction": true,
+    "prefix_recomputation": {
+      "passed": true,
+      "snapshots": [
+        {
+          "row": 29,
+          "time": "2025-05-01 17:14:00",
+          "normal_prefix_rows": 0,
+          "direct_cells": 0,
+          "threshold_matches": true,
+          "max_abs_error": 0.0
+        },
+        {
+          "row": 62,
+          "time": "2025-05-01 17:30:30",
+          "normal_prefix_rows": 11,
+          "direct_cells": 2,
+          "threshold_matches": true,
+          "max_abs_error": 3.637978807091713e-12
+        },
+        {
+          "row": 2631,
+          "time": "2025-05-11 15:46:00",
+          "normal_prefix_rows": 1133,
+          "direct_cells": 32,
+          "threshold_matches": true,
+          "max_abs_error": 1.7053025658242404e-13
+        },
+        {
+          "row": 5270,
+          "time": "2025-05-17 16:03:00",
+          "normal_prefix_rows": 1452,
+          "direct_cells": 41,
+          "threshold_matches": true,
+          "max_abs_error": 9.094947017729282e-13
+        },
+        {
+          "row": 7719,
+          "time": "2025-05-26 16:40:00",
+          "normal_prefix_rows": 1452,
+          "direct_cells": 41,
+          "threshold_matches": true,
+          "max_abs_error": 9.094947017729282e-13
+        }
+      ]
+    }
+  },
+  "predictions_and_summaries_independently_rescored": true,
+  "frozen": {
+    "S": {
+      "Top1": 0.5730158730158729,
+      "Top3": 0.6746031746031745,
+      "Top5": 0.71984126984127
+    },
+    "M": {
+      "Top1": 0.011627906976744186,
+      "Top3": 0.374418604651163,
+      "Top5": 0.5364341085271317,
+      "Top10": 0.7806201550387598
+    }
+  },
+  "canonical_replay": "all S/M predictions and summaries exactly match source results",
+  "cache_rebuild": "all arrays bit-identical to bundled train/S/M snapshots",
+  "git_checkout_bytes": "All files listed in the manifest are protected from Git text conversion."
+}
